@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Ana Sayfa{% endblock %}
+
+{% block content %}
+<h2 class="text-2xl font-bold text-red-700 mb-6">Ana Sayfa</h2>
+
+<div class="grid grid-cols-2 gap-6">
+    <a href="{% url 'vardiya' %}" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg text-red-700">📅 Vardiya Listesi</h3>
+        <p class="text-gray-600">Çalışanların vardiya çizelgesini görüntüleyin.</p>
+    </a>
+
+    <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg text-red-700">📝 Formlar</h3>
+        <p class="text-gray-600">İşlemler için gerekli formlar.</p>
+    </a>
+
+    <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg text-red-700">⚠️ Arızalar</h3>
+        <p class="text-gray-600">Sistem arızalarını takip edin.</p>
+    </a>
+
+    <a href="#" class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="font-semibold text-lg text-red-700">🚗 Araçlar</h3>
+        <p class="text-gray-600">Araç envanterini görüntüleyin.</p>
+    </a>
+</div>
+{% endblock %}
